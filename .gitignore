@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+*.egg-info/
+dist/
+build/
+sample_input.wav
+sample_output.wav
+node_modules/
+.DS_Store

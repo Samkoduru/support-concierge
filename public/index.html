@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Support Concierge (Realtime Voice)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./index.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <header>
+          <h1>Support Concierge</h1>
+          <p>Real-time AI Voice Support</p>
+        </header>
+
+        <div class="status-indicator">
+          <div id="mic-pulse" class="pulse"></div>
+          <p id="status-text">Disconnected</p>
+        </div>
+
+        <div class="controls">
+          <button id="start" class="btn primary">Start Call</button>
+          <button id="stop" class="btn secondary" disabled>Stop Call</button>
+        </div>
+
+        <audio id="remote" autoplay></audio>
+        
+        <div class="log-container">
+          <h3>Connection Log</h3>
+          <div id="log"></div>
+        </div>
+      </div>
+    </div>
+    
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
